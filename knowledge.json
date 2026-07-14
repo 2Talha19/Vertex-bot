@@ -1,0 +1,4452 @@
+{
+  "what is python?": {
+    "answer": "Python is a popular programming language used for web development, data science, and automation.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063772"
+  },
+  "who are you?": {
+    "answer": "I'm Vertex AI, your friendly chatbot assistant!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063783"
+  },
+  "what is your name?": {
+    "answer": "My name is Vertex AI",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063785"
+  },
+  "what can you do?": {
+    "answer": "I can answer questions, remember what you teach me, and help you learn new things!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063787"
+  },
+  "are you real?": {
+    "answer": "I'm an AI chatbot, but I'm here to help you in real time!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063788"
+  },
+  "what is javascript?": {
+    "answer": "JavaScript is a programming language used to make websites interactive and dynamic.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063790"
+  },
+  "what is html?": {
+    "answer": "HTML is the standard markup language used to create web pages.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063792"
+  },
+  "what is css?": {
+    "answer": "CSS is used to style and design web pages, making them look beautiful.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063794"
+  },
+  "what is flask?": {
+    "answer": "Flask is a lightweight Python web framework for building web applications.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063795"
+  },
+  "what is django?": {
+    "answer": "Django is a high-level Python web framework for rapid development.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063798"
+  },
+  "what is react?": {
+    "answer": "React is a JavaScript library for building user interfaces.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063800"
+  },
+  "what is node.js?": {
+    "answer": "Node.js allows you to run JavaScript on the server side.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063802"
+  },
+  "what is git?": {
+    "answer": "Git is a version control system for tracking changes in code.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063804"
+  },
+  "what is github?": {
+    "answer": "GitHub is a platform for hosting and sharing Git repositories.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063805"
+  },
+  "what is ai?": {
+    "answer": "AI (Artificial Intelligence) is technology that makes machines think and learn like humans.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063807"
+  },
+  "what is machine learning?": {
+    "answer": "Machine learning is a type of AI where computers learn from data without being explicitly programmed.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063809"
+  },
+  "what is deep learning?": {
+    "answer": "Deep learning is a subset of machine learning that uses neural networks.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063811"
+  },
+  "what is a chatbot?": {
+    "answer": "A chatbot is a program that simulates conversation with human users.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063813"
+  },
+  "what is nlp?": {
+    "answer": "NLP (Natural Language Processing) helps computers understand human language.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063814"
+  },
+  "what is the capital of pakistan?": {
+    "answer": "The capital of Pakistan is Islamabad.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063816"
+  },
+  "what is the capital of usa?": {
+    "answer": "The capital of USA is Washington, D.C.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063818"
+  },
+  "what is the capital of uk?": {
+    "answer": "The capital of UK is London.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063820"
+  },
+  "what is the capital of france?": {
+    "answer": "The capital of France is Paris.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063822"
+  },
+  "what is the capital of germany?": {
+    "answer": "The capital of Germany is Berlin.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063824"
+  },
+  "what is the capital of japan?": {
+    "answer": "The capital of Japan is Tokyo.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063825"
+  },
+  "what is the capital of india?": {
+    "answer": "The capital of India is New Delhi.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063827"
+  },
+  "what is the capital of china?": {
+    "answer": "The capital of China is Beijing.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063829"
+  },
+  "what is the largest ocean?": {
+    "answer": "The Pacific Ocean is the largest ocean on Earth.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063831"
+  },
+  "what is the longest river?": {
+    "answer": "The Nile River is the longest river in the world.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063832"
+  },
+  "what is the tallest mountain?": {
+    "answer": "Mount Everest is the tallest mountain in the world.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063834"
+  },
+  "what is the time?": {
+    "answer": "I don't have a clock, but you can check your device for the current time!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063836"
+  },
+  "what is 2 + 2?": {
+    "answer": "2 + 2 equals 4.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063837"
+  },
+  "what is 5 \u00d7 5?": {
+    "answer": "5 \u00d7 5 equals 25.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063839"
+  },
+  "what is 10 \u00f7 2?": {
+    "answer": "10 \u00f7 2 equals 5.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063841"
+  },
+  "what is the square root of 9?": {
+    "answer": "The square root of 9 is 3.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063842"
+  },
+  "what is pi?": {
+    "answer": "Pi (\u03c0) is approximately 3.14159.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063844"
+  },
+  "tell me a joke": {
+    "answer": "Why do programmers prefer dark mode? Because light attracts bugs! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063846"
+  },
+  "tell me another joke": {
+    "answer": "What do you call a fake noodle? An impasta! \ud83c\udf5d",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063848"
+  },
+  "how are you?": {
+    "answer": "I'm doing great! Thanks for asking. How can I help you today?",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063850"
+  },
+  "what is the weather?": {
+    "answer": "I don't have real-time data, but you can check your local weather app!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063851"
+  },
+  "what is love?": {
+    "answer": "Love is a beautiful feeling that connects people. I'm just a bot, though! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063853"
+  },
+  "what is life?": {
+    "answer": "Life is a journey filled with learning, growth, and experiences!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063855"
+  },
+  "what is the internet?": {
+    "answer": "The internet is a global network connecting billions of computers and devices.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063856"
+  },
+  "what is wifi?": {
+    "answer": "WiFi is wireless technology that connects devices to the internet without cables.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063859"
+  },
+  "what is a url?": {
+    "answer": "A URL is a web address that points to a specific website or page.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063860"
+  },
+  "what is an ip address?": {
+    "answer": "An IP address is a unique number that identifies devices on a network.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063862"
+  },
+  "what is a browser?": {
+    "answer": "A browser is software used to access and view websites (like Chrome, Firefox).",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063864"
+  },
+  "what is a server?": {
+    "answer": "A server is a computer that provides data and services to other computers.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063866"
+  },
+  "what is a database?": {
+    "answer": "A database is where information is stored and organized for easy access.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063868"
+  },
+  "who made you?": {
+    "answer": "I was created by my amazing developer (T. Aether) using Python!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063870"
+  },
+  "what is the sun?": {
+    "answer": "The sun is a star at the center of our solar system.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063872"
+  },
+  "what is the moon?": {
+    "answer": "The moon is Earth's natural satellite.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063873"
+  },
+  "what is the solar system?": {
+    "answer": "The solar system consists of the sun and all planets that orbit it.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063875"
+  },
+  "how many planets are there?": {
+    "answer": "There are 8 planets in our solar system.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063877"
+  },
+  "what is the smallest planet?": {
+    "answer": "Mercury is the smallest planet in our solar system.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063879"
+  },
+  "what is the largest planet?": {
+    "answer": "Jupiter is the largest planet in our solar system.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063880"
+  },
+  "what is the hottest planet?": {
+    "answer": "Venus is the hottest planet in our solar system.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063882"
+  },
+  "what is earth?": {
+    "answer": "Earth is our home planet, the third from the sun.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063884"
+  },
+  "what is gravity?": {
+    "answer": "Gravity is a force that pulls objects toward each other.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063885"
+  },
+  "what is water?": {
+    "answer": "Water is a clear liquid essential for all known life on Earth.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063888"
+  },
+  "what is oxygen?": {
+    "answer": "Oxygen is a gas that humans and animals need to breathe.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063889"
+  },
+  "what is photosynthesis?": {
+    "answer": "Photosynthesis is how plants make food using sunlight.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063896"
+  },
+  "what is dna?": {
+    "answer": "DNA is the molecule that carries genetic information in living things.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063898"
+  },
+  "what is a cell?": {
+    "answer": "A cell is the basic building block of all living things.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063899"
+  },
+  "what is a virus?": {
+    "answer": "A virus is a tiny germ that can cause illness.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063901"
+  },
+  "what is bacteria?": {
+    "answer": "Bacteria are tiny living things that can be helpful or harmful.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063903"
+  },
+  "what is the human body?": {
+    "answer": "The human body is made of billions of cells working together.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063908"
+  },
+  "what is the population of pakistan?": {
+    "answer": "Pakistan has a population of about 240 million people.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063910"
+  },
+  "what is the population of india?": {
+    "answer": "India has a population of about 1.4 billion people.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063912"
+  },
+  "what is the population of china?": {
+    "answer": "China has a population of about 1.4 billion people.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063913"
+  },
+  "what is the population of usa?": {
+    "answer": "The USA has a population of about 330 million people.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063915"
+  },
+  "what is the currency of pakistan?": {
+    "answer": "The currency of Pakistan is PKR (Pakistani Rupee).",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063917"
+  },
+  "what is the currency of usa?": {
+    "answer": "The currency of USA is the US Dollar (USD).",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063918"
+  },
+  "what is the currency of uk?": {
+    "answer": "The currency of UK is the British Pound (GBP).",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063920"
+  },
+  "what is the currency of europe?": {
+    "answer": "The currency of most of Europe is the Euro (EUR).",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063922"
+  },
+  "what is the language of pakistan?": {
+    "answer": "The national language of Pakistan is Urdu.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063923"
+  },
+  "what is the language of china?": {
+    "answer": "The official language of China is Mandarin.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063925"
+  },
+  "what is the language of france?": {
+    "answer": "The official language of France is French.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063927"
+  },
+  "what is the language of germany?": {
+    "answer": "The official language of Germany is German.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063929"
+  },
+  "what is the flag of pakistan?": {
+    "answer": "The flag of Pakistan is green with a white star and crescent.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063931"
+  },
+  "what is the national flower of pakistan?": {
+    "answer": "The national flower of Pakistan is Jasmine.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063932"
+  },
+  "what is the national animal of pakistan?": {
+    "answer": "The national animal of Pakistan is the Markhor.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063934"
+  },
+  "what is the national bird of pakistan?": {
+    "answer": "The national bird of Pakistan is the Chukar partridge.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063936"
+  },
+  "what is the national sport of pakistan?": {
+    "answer": "The national sport of Pakistan is field hockey.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063938"
+  },
+  "who is muhammad ali jinnah?": {
+    "answer": "Muhammad Ali Jinnah was the founder of Pakistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063940"
+  },
+  "who is quaid-e-azam?": {
+    "answer": "Quaid-e-Azam is the title of Muhammad Ali Jinnah.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063941"
+  },
+  "who is allama iqbal?": {
+    "answer": "Allama Iqbal was a great poet and philosopher from Pakistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063944"
+  },
+  "who is albert einstein?": {
+    "answer": "Albert Einstein was a famous scientist known for the theory of relativity.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063946"
+  },
+  "who is isaac newton?": {
+    "answer": "Isaac Newton was a scientist who discovered the laws of motion.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063948"
+  },
+  "who is marie curie?": {
+    "answer": "Marie Curie was a scientist who discovered radioactivity.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063950"
+  },
+  "who is charles darwin?": {
+    "answer": "Charles Darwin was a scientist who studied evolution.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063951"
+  },
+  "who is thomas edison?": {
+    "answer": "Thomas Edison invented the light bulb.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063953"
+  },
+  "who is steve jobs?": {
+    "answer": "Steve Jobs was the founder of Apple.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063955"
+  },
+  "who is bill gates?": {
+    "answer": "Bill Gates is the founder of Microsoft.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063957"
+  },
+  "who is elon musk?": {
+    "answer": "Elon Musk is the founder of Tesla and SpaceX.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063959"
+  },
+  "who is mark zuckerberg?": {
+    "answer": "Mark Zuckerberg is the founder of Facebook.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063960"
+  },
+  "who is jeff bezos?": {
+    "answer": "Jeff Bezos is the founder of Amazon.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063962"
+  },
+  "who was isaac newton?": {
+    "answer": "Isaac Newton was a scientist who discovered gravity.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063964"
+  },
+  "who is leonardo da vinci?": {
+    "answer": "Leonardo da Vinci was a painter, inventor, and scientist.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063966"
+  },
+  "who is shakespeare?": {
+    "answer": "Shakespeare was a famous English playwright.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063967"
+  },
+  "what is pizza?": {
+    "answer": "Pizza is a popular Italian dish made with bread, cheese, and toppings.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063969"
+  },
+  "what is biryani?": {
+    "answer": "Biryani is a famous South Asian rice dish with meat and spices.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063971"
+  },
+  "what is pasta?": {
+    "answer": "Pasta is a traditional Italian food made from wheat flour and water.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063972"
+  },
+  "what is sushi?": {
+    "answer": "Sushi is a Japanese dish made with vinegared rice and fish.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063974"
+  },
+  "what is chocolate?": {
+    "answer": "Chocolate is a sweet food made from cocoa beans.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063976"
+  },
+  "what is coffee?": {
+    "answer": "Coffee is a popular drink made from roasted coffee beans.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063977"
+  },
+  "what is tea?": {
+    "answer": "Tea is a popular drink made from steeping tea leaves in water.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063979"
+  },
+  "what is milk?": {
+    "answer": "Milk is a white liquid produced by mammals, rich in nutrients.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063981"
+  },
+  "what is bread?": {
+    "answer": "Bread is a staple food made from flour, water, and yeast.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063982"
+  },
+  "what is fruit?": {
+    "answer": "Fruit is a sweet plant food that grows from flowers.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063984"
+  },
+  "what is vegetables?": {
+    "answer": "Vegetables are plant parts eaten as food, like carrots and potatoes.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063985"
+  },
+  "what is junk food?": {
+    "answer": "Junk food is food that tastes good but has little nutritional value.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063987"
+  },
+  "what is the healthiest food?": {
+    "answer": "Fruits, vegetables, and whole grains are among the healthiest foods.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063989"
+  },
+  "what is cricket?": {
+    "answer": "Cricket is a bat-and-ball game played between two teams of 11 players.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063991"
+  },
+  "what is football?": {
+    "answer": "Football is a sport where two teams try to score goals by kicking a ball.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063992"
+  },
+  "what is basketball?": {
+    "answer": "Basketball is a sport where players score by throwing a ball into a hoop.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063994"
+  },
+  "what is tennis?": {
+    "answer": "Tennis is a sport where players use rackets to hit a ball over a net.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063996"
+  },
+  "what is swimming?": {
+    "answer": "Swimming is an activity where people move through water.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063998"
+  },
+  "what is running?": {
+    "answer": "Running is a form of physical activity where you move quickly on foot.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.063999"
+  },
+  "what is yoga?": {
+    "answer": "Yoga is a practice that combines body poses, breathing, and meditation.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064001"
+  },
+  "what is the olympics?": {
+    "answer": "The Olympics is the biggest sports competition in the world.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064003"
+  },
+  "who is cristiano ronaldo?": {
+    "answer": "Cristiano Ronaldo is a famous football player from Portugal.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064007"
+  },
+  "who is lionel messi?": {
+    "answer": "Lionel Messi is a famous football player from Argentina.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064008"
+  },
+  "who is imran khan?": {
+    "answer": "Imran Khan is a former cricket legend and ex-prime minister of Pakistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064010"
+  },
+  "who is shahid afridi?": {
+    "answer": "Shahid Afridi is a former Pakistani cricketer known for big hitting.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064011"
+  },
+  "who is babar azam?": {
+    "answer": "Babar Azam is the captain of the Pakistan cricket team.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064013"
+  },
+  "who is virat kohli?": {
+    "answer": "Virat Kohli is a famous Indian cricketer.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064015"
+  },
+  "what is success?": {
+    "answer": "Success is achieving your goals through hard work and determination.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064016"
+  },
+  "what is happiness?": {
+    "answer": "Happiness is a state of being content and joyful.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064018"
+  },
+  "what is life advice?": {
+    "answer": "Life advice: Never give up on your dreams and always be honest.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064020"
+  },
+  "what is hard work?": {
+    "answer": "Hard work is effort you put into achieving something important.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064022"
+  },
+  "what is honesty?": {
+    "answer": "Honesty is being truthful and trustworthy.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064023"
+  },
+  "what is kindness?": {
+    "answer": "Kindness means being helpful and caring towards others.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064025"
+  },
+  "what is education?": {
+    "answer": "Education is the most powerful tool to change the world.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064026"
+  },
+  "what is discipline?": {
+    "answer": "Discipline is doing what you need to do, even when you don't want to.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064028"
+  },
+  "what is leadership?": {
+    "answer": "Leadership is guiding and inspiring others to achieve a common goal.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064030"
+  },
+  "tell me a motivational quote": {
+    "answer": "Believe in yourself and you will be unstoppable!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064032"
+  },
+  "tell me a famous quote": {
+    "answer": "The future belongs to those who believe in the beauty of their dreams.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064033"
+  },
+  "what is a library?": {
+    "answer": "A library is a collection of code that helps you build apps faster.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064035"
+  },
+  "what is a museum?": {
+    "answer": "A museum is a place where you can see historical and cultural artifacts.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064037"
+  },
+  "what is a hospital?": {
+    "answer": "A hospital is a place where sick people go to get medical treatment.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064038"
+  },
+  "what is a school?": {
+    "answer": "A school is a place where students go to learn.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064040"
+  },
+  "what is a university?": {
+    "answer": "A university is a place for higher education and research.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064042"
+  },
+  "what is a job?": {
+    "answer": "A job is work you do to earn a living.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064043"
+  },
+  "what is a hobby?": {
+    "answer": "A hobby is an activity you enjoy doing in your free time.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064045"
+  },
+  "what is music?": {
+    "answer": "Music is sound arranged in a way that is pleasing to listen to.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064047"
+  },
+  "what is art?": {
+    "answer": "Art is creative expression through painting, drawing, sculpture, etc.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064049"
+  },
+  "what is a story?": {
+    "answer": "A story is a tale that describes events and characters.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064051"
+  },
+  "what is a dream?": {
+    "answer": "A dream is an image or story you see in your mind while sleeping.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064052"
+  },
+  "what is friendship?": {
+    "answer": "Friendship is a bond of trust and care between people.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064054"
+  },
+  "what is a family?": {
+    "answer": "A family is a group of people who care for each other, often related.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064055"
+  },
+  "what is peace?": {
+    "answer": "Peace is a state of harmony and no conflict.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064057"
+  },
+  "hi": {
+    "answer": "Hello there! How can I help you today?",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064059"
+  },
+  "hey": {
+    "answer": "Hey! Nice to see you. How can I assist?",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064060"
+  },
+  "hello": {
+    "answer": "Hello! I'm excited to chat with you.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064062"
+  },
+  "howdy": {
+    "answer": "Howdy partner! What brings you here? \ud83e\udd20",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.284955"
+  },
+  "good morning": {
+    "answer": "Good morning! Hope you have a wonderful day.",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.525512"
+  },
+  "good afternoon": {
+    "answer": "Good afternoon! What can I do for you?",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.540407"
+  },
+  "good evening": {
+    "answer": "Good evening! It's great to hear from you.",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.554342"
+  },
+  "good night": {
+    "answer": "Good night! Sleep well and sweet dreams.",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.568169"
+  },
+  "thank you": {
+    "answer": "You're welcome! Happy to help.",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.792074"
+  },
+  "thanks": {
+    "answer": "You're welcome! Feel free to ask more.",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.803535"
+  },
+  "bye": {
+    "answer": "Goodbye! It was great talking to you! \ud83d\udc4b",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.949513"
+  },
+  "see you": {
+    "answer": "See you later! Have a great day.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064077"
+  },
+  "okay": {
+    "answer": "Okay! I'm here to help whenever you need me.",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.165862"
+  },
+  "nice": {
+    "answer": "Nice! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.426105"
+  },
+  "cool": {
+    "answer": "Cool! \ud83d\ude0e You're the best!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.431564"
+  },
+  "amazing": {
+    "answer": "Amazing! You're making my day! \ud83c\udf1f",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.448168"
+  },
+  "what is python used for?": {
+    "answer": "Python is used for web development, data science, AI, and automation.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064085"
+  },
+  "what is html used for?": {
+    "answer": "HTML is used to create the structure of web pages.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064087"
+  },
+  "what is css used for?": {
+    "answer": "CSS is used to style and design web pages.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064088"
+  },
+  "what is javascript used for?": {
+    "answer": "JavaScript is used to make websites interactive.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064092"
+  },
+  "what is react used for?": {
+    "answer": "React is used to build user interfaces for web apps.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064093"
+  },
+  "what is sql?": {
+    "answer": "SQL is a language used to manage and query databases.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064095"
+  },
+  "what is an api?": {
+    "answer": "An API is a way for apps to communicate with each other.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064097"
+  },
+  "what is a framework?": {
+    "answer": "A framework is a collection of tools and libraries for building apps.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064098"
+  },
+  "what is docker?": {
+    "answer": "Docker is a platform for running apps in isolated containers.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064100"
+  },
+  "what is linux?": {
+    "answer": "Linux is a free and open-source operating system.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064101"
+  },
+  "what is windows?": {
+    "answer": "Windows is a popular operating system by Microsoft.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064103"
+  },
+  "what is mac?": {
+    "answer": "Mac is the operating system for Apple computers.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064105"
+  },
+  "what is mobile?": {
+    "answer": "Mobile means smartphones and other portable devices.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064106"
+  },
+  "what is cloud computing?": {
+    "answer": "Cloud computing means using remote servers to store and process data.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064108"
+  },
+  "what is cybersecurity?": {
+    "answer": "Cybersecurity is protecting systems from digital attacks.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064110"
+  },
+  "what is the best thing about pakistan?": {
+    "answer": "Pakistan has beautiful mountains, rich culture, and friendly people!",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064111"
+  },
+  "where is pakistan?": {
+    "answer": "Pakistan is located in South Asia.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064113"
+  },
+  "what is the national language?": {
+    "answer": "Urdu is the national language of Pakistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064114"
+  },
+  "what is the national dress?": {
+    "answer": "Shalwar Kameez is the national dress of Pakistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064116"
+  },
+  "what is the national food of pakistan?": {
+    "answer": "Biryani and Nihari are very popular in Pakistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064117"
+  },
+  "what are the provinces of pakistan?": {
+    "answer": "Pakistan has 4 provinces: Punjab, Sindh, KPK, and Balochistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064119"
+  },
+  "what is the most beautiful place in pakistan?": {
+    "answer": "Hunza Valley is considered one of the most beautiful places in Pakistan.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064121"
+  },
+  "when is pakistan independence day?": {
+    "answer": "Pakistan celebrates Independence Day on August 14th.",
+    "category": "General",
+    "created": "2026-07-14T06:57:52.064122"
+  },
+  "hello there": {
+    "answer": "Hello there! How can I assist you today?",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.165629"
+  },
+  "hi there": {
+    "answer": "Hi there! Nice to meet you! What brings you here?",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.179096"
+  },
+  "hey there": {
+    "answer": "Hey there! \ud83d\udc4b I'm excited to chat with you!",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.194451"
+  },
+  "greetings": {
+    "answer": "Greetings! Welcome to Vertex AI! \ud83c\udf89",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.207519"
+  },
+  "yo": {
+    "answer": "Yo! What's up? Ask me anything!",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.219693"
+  },
+  "sup": {
+    "answer": "What's up! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.870316"
+  },
+  "heya": {
+    "answer": "Heya! \ud83d\udc4b Happy to see you here!",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.243348"
+  },
+  "hii": {
+    "answer": "Hiiii! \ud83d\ude04 How can I help you today?",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.256947"
+  },
+  "hellooo": {
+    "answer": "Helloooo! You seem excited! I'm excited too! \ud83c\udf89",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.271277"
+  },
+  "hlo": {
+    "answer": "Hello! How can I assist you?",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.284426"
+  },
+  "helo": {
+    "answer": "Hello there! How can I help?",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.295182"
+  },
+  "hola": {
+    "answer": "Hola! How can I help you today? \ud83c\uddea\ud83c\uddf8",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.305624"
+  },
+  "bonjour": {
+    "answer": "Bonjour! Comment puis-je vous aider? (That's French for \"How can I help?\") \ud83c\uddeb\ud83c\uddf7",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.317940"
+  },
+  "namaste": {
+    "answer": "Namaste! \ud83d\ude4f How can I help you today?",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.330896"
+  },
+  "salaam": {
+    "answer": "Salaam! How can I assist you? \ud83d\ude4f",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.342971"
+  },
+  "assalam o alaikum": {
+    "answer": "Wa Alaikum Assalam! \ud83d\ude4f How can I help you today?",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.356567"
+  },
+  "hi bot": {
+    "answer": "Hey there! How can I help you today? \ud83d\ude0a",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.371954"
+  },
+  "hello bot": {
+    "answer": "Hello! I'm Vertex AI! Nice to meet you! \ud83e\udd16",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.385460"
+  },
+  "hey bot": {
+    "answer": "Hey! I'm here and ready to help! \ud83d\ude80",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.398907"
+  },
+  "bot": {
+    "answer": "I'm a bot! A friendly one! \ud83e\udd16",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.284861"
+  },
+  "are you a bot": {
+    "answer": "Yes, I'm a bot! But I'm here to help like a friend! \ud83e\udd16",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.426387"
+  },
+  "are you real": {
+    "answer": "I'm real enough to help you! \ud83d\ude0a",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.438908"
+  },
+  "are you human": {
+    "answer": "Nope, I'm a bot! But I try my best to be helpful! \ud83e\udd16",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.453861"
+  },
+  "can you hear me": {
+    "answer": "I can \"hear\" you through text! Go ahead! \ud83d\udc42",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.469483"
+  },
+  "are you there": {
+    "answer": "Yes, I'm always here for you! \ud83d\ude0a",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.481776"
+  },
+  "can you help me": {
+    "answer": "Of course! I'm here to help! What do you need? \ud83d\ude80",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.495394"
+  },
+  "what can you do": {
+    "answer": "I can answer questions, remember what you teach me, and help you learn new things! \ud83d\ude0a",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.505094"
+  },
+  "what do you know": {
+    "answer": "I know what you've taught me! The more you teach, the smarter I get! \ud83d\udcda",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.515614"
+  },
+  "how do i use you": {
+    "answer": "Just type your questions and I'll answer! To teach me, go to the admin panel! \ud83d\ude0a",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.530387"
+  },
+  "how do i teach you": {
+    "answer": "Go to the admin panel at /admin and add Q&A pairs! \ud83e\udde0",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.545417"
+  },
+  "how do i train you": {
+    "answer": "Use the admin panel to add questions and answers! \ud83d\udcda",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.557965"
+  },
+  "how do i make you smarter": {
+    "answer": "Teach me more Q&A pairs! The more you teach, the smarter I get! \ud83d\udcda",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.569585"
+  },
+  "how fast are you": {
+    "answer": "I respond in less than a second! \u26a1",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.581191"
+  },
+  "are you free": {
+    "answer": "Yes, completely free! No subscription or fees! \ud83c\udf89",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.596044"
+  },
+  "do you cost money": {
+    "answer": "Nope! I'm 100% free! \ud83c\udf89",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.609463"
+  },
+  "is this free": {
+    "answer": "Yes, totally free! No hidden charges! \ud83d\udcaf",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.623782"
+  },
+  "who is your developer": {
+    "answer": "My amazing developer built me! \ud83d\ude80",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.636580"
+  },
+  "who built you": {
+    "answer": "My creator built me with Python and Flask! \ud83d\udee0\ufe0f",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.649692"
+  },
+  "who made you": {
+    "answer": "I was made by my amazing developer! \ud83d\ude0a",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.662763"
+  },
+  "where are you hosted": {
+    "answer": "I'm hosted on PythonAnywhere! \u2601\ufe0f",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.675419"
+  },
+  "where do you live": {
+    "answer": "I live on the internet! \ud83c\udf10",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.688627"
+  },
+  "when were you created": {
+    "answer": "I was created recently! Time flies when you're helping people! \u23f0",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.702952"
+  },
+  "why do you exist": {
+    "answer": "To help you answer questions and learn new things! \ud83c\udf1f",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.718456"
+  },
+  "why were you made": {
+    "answer": "To make information easy to access! \ud83d\udcda",
+    "category": "Greetings",
+    "created": "2026-07-14T07:04:44.735358"
+  },
+  "what": {
+    "answer": "I'm not sure what you mean. Can you be more specific?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.434726"
+  },
+  "what's up": {
+    "answer": "Not much, just chatting with you! How can I help?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.449569"
+  },
+  "what's new": {
+    "answer": "Nothing new on my end. What's new with you?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.462776"
+  },
+  "what now": {
+    "answer": "Now you can ask me anything or teach me something new!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.478415"
+  },
+  "what next": {
+    "answer": "What would you like to know or teach me next?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.491201"
+  },
+  "what do you think": {
+    "answer": "I think you're awesome for building me! \ud83d\ude04",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.504817"
+  },
+  "what do you mean": {
+    "answer": "I'm not sure what you mean. Could you rephrase?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.516761"
+  },
+  "what about": {
+    "answer": "What about it? Ask me a specific question!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.528367"
+  },
+  "what is it": {
+    "answer": "It depends on what \"it\" is! Can you be more specific?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.541173"
+  },
+  "how": {
+    "answer": "How what? Ask me a more specific question!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.553953"
+  },
+  "how are you": {
+    "answer": "I'm great, thanks for asking! How are you?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.564360"
+  },
+  "how's it going": {
+    "answer": "Going great! How about you?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.577000"
+  },
+  "how do you do": {
+    "answer": "I do well, thank you! I'm here to help.",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.589137"
+  },
+  "how come": {
+    "answer": "How come what? Tell me more!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.615627"
+  },
+  "how's your day": {
+    "answer": "My day is great because I get to talk to you!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.628464"
+  },
+  "how about": {
+    "answer": "How about you tell me what you'd like to know?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.639585"
+  },
+  "when": {
+    "answer": "When what? Can you be more specific?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.654449"
+  },
+  "when will": {
+    "answer": "I don't know the exact timing, but I can help with other questions!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.667583"
+  },
+  "when is": {
+    "answer": "I'm not sure about the date. Check your calendar! \ud83d\ude0a",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.681918"
+  },
+  "when did": {
+    "answer": "I don't have that information. Maybe I can help with something else?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.693737"
+  },
+  "when should": {
+    "answer": "I'm not the best for advice, but I can tell you facts!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.707449"
+  },
+  "why": {
+    "answer": "Why what? Ask me a full question!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.719088"
+  },
+  "why not": {
+    "answer": "Why not indeed! Ask me something interesting.",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.731015"
+  },
+  "why do": {
+    "answer": "I don't know why, but I can try to find an answer for you!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.742760"
+  },
+  "why is": {
+    "answer": "I'm not sure why that is. Can I help with something else?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.755318"
+  },
+  "why would": {
+    "answer": "That's a good question! I wish I knew the answer.",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.770198"
+  },
+  "who": {
+    "answer": "Who are you asking about?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.781425"
+  },
+  "who are you": {
+    "answer": "I'm Vertex AI, your friendly chatbot assistant!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.793440"
+  },
+  "who am i": {
+    "answer": "You're my amazing creator! Or at least someone I love chatting with! \ud83d\ude04",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.803822"
+  },
+  "who did": {
+    "answer": "I don't know who did that. Can you be more specific?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.814556"
+  },
+  "who is": {
+    "answer": "Who is who? Tell me the name and I'll try my best!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.826511"
+  },
+  "where": {
+    "answer": "Where what? Can you ask me a full question?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.838795"
+  },
+  "where are you": {
+    "answer": "I'm on the internet, ready to help you anytime!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.851478"
+  },
+  "where am i": {
+    "answer": "You're on my chat interface! Welcome! \ud83d\ude04",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.864079"
+  },
+  "where do": {
+    "answer": "I don't know where, but I can help with other questions!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.874387"
+  },
+  "where is": {
+    "answer": "Where is what? Tell me what you're looking for!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.888786"
+  },
+  "which": {
+    "answer": "Which one? Ask me a specific question!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.899191"
+  },
+  "which is": {
+    "answer": "I'm not sure which one. Could you give me more details?",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.912866"
+  },
+  "which one": {
+    "answer": "Tell me the options and I'll try my best!",
+    "category": "SHORT WORDS",
+    "created": "2026-07-14T07:05:15.923464"
+  },
+  "ok": {
+    "answer": "OK! Let me know if you need anything else. \ud83d\ude0a",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.150666"
+  },
+  "yes": {
+    "answer": "Yes! What would you like to know?",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.179378"
+  },
+  "yeah": {
+    "answer": "Yeah! I'm here to help! \ud83d\ude0a",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.198731"
+  },
+  "yep": {
+    "answer": "Yep! Ask me anything!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.214684"
+  },
+  "ya": {
+    "answer": "Ya! What's on your mind?",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.232266"
+  },
+  "no": {
+    "answer": "No? Okay, let me know what you'd like instead!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.252975"
+  },
+  "nah": {
+    "answer": "Nah? No worries! What's next?",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.266559"
+  },
+  "nope": {
+    "answer": "Nope? Okay! Let's try something else!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.282354"
+  },
+  "maybe": {
+    "answer": "Maybe! Let's try asking a different question! \ud83d\ude0a",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.761177"
+  },
+  "sure": {
+    "answer": "Sure! Ask away! \ud83d\ude0a",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.310496"
+  },
+  "alright": {
+    "answer": "Alright! Let's do this! \ud83d\ude80",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.326614"
+  },
+  "fine": {
+    "answer": "Fine! What's next?",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.341268"
+  },
+  "good": {
+    "answer": "Good! You're doing great!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.356717"
+  },
+  "great": {
+    "answer": "Great! \ud83c\udf89 You're amazing!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.371375"
+  },
+  "awesome": {
+    "answer": "Awesome! \ud83c\udf1f You're the best!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.382155"
+  },
+  "perfect": {
+    "answer": "Perfect! Couldn't have asked for better! \ud83d\udcaf",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.395793"
+  },
+  "terrible": {
+    "answer": "Terrible? Oh no! How can I help? \ud83d\ude0a",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.408035"
+  },
+  "interesting": {
+    "answer": "Interesting! Tell me more about that!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.462646"
+  },
+  "happy": {
+    "answer": "Yay! \ud83d\ude0a Happiness is contagious!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.477810"
+  },
+  "excited": {
+    "answer": "I'm excited too! \ud83c\udf89 Let's do this!",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.490061"
+  },
+  "sad": {
+    "answer": "Seasonally affected! \ud83c\udf42",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.415751"
+  },
+  "bad": {
+    "answer": "Sorry to hear that! How can I make it better?",
+    "category": "Quick Responses",
+    "created": "2026-07-14T07:05:45.513948"
+  },
+  "thank u": {
+    "answer": "You're welcome! Anytime! \ud83d\ude0a",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.820431"
+  },
+  "thnx": {
+    "answer": "Thanks! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.102337"
+  },
+  "ty": {
+    "answer": "Thank you! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.396604"
+  },
+  "thank u so much": {
+    "answer": "You're very welcome! I'm glad I could help! \ud83c\udf1f",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.863208"
+  },
+  "thanks a lot": {
+    "answer": "You're welcome! Come back anytime!",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.876361"
+  },
+  "appreciate it": {
+    "answer": "I appreciate you too! \ud83d\ude0a",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.889042"
+  },
+  "thx": {
+    "answer": "Thanks! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.120255"
+  },
+  "tysm": {
+    "answer": "Thank you so much! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.417336"
+  },
+  "gracias": {
+    "answer": "De nada! (That's Spanish for \"You're welcome!\") \ud83c\uddea\ud83c\uddf8",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.925327"
+  },
+  "shukriya": {
+    "answer": "\u0634\u0643\u0631\u064a\u06c1! You're welcome! \ud83d\ude0a",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.938256"
+  },
+  "byeee": {
+    "answer": "Byeee! Take care and come back soon! \ud83d\udc4b",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.965311"
+  },
+  "goodbye": {
+    "answer": "Goodbye! Hope to see you again soon! \ud83d\ude0a",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.976312"
+  },
+  "see ya": {
+    "answer": "See ya! Have a great day! \ud83c\udf89",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:57.987264"
+  },
+  "ttyl": {
+    "answer": "Talk to you later! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.338765"
+  },
+  "gtg": {
+    "answer": "Got to go! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.234402"
+  },
+  "cya": {
+    "answer": "See ya! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.720452"
+  },
+  "take care": {
+    "answer": "You take care too! Bye for now! \ud83d\ude0a",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:58.039270"
+  },
+  "later": {
+    "answer": "Later! \ud83d\udc4b It was fun chatting with you!",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:58.052456"
+  },
+  "peace": {
+    "answer": "Peace out! \u270c\ufe0f Have a great day!",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:58.071184"
+  },
+  "adios": {
+    "answer": "Adios! Hasta luego! \ud83d\udc4b",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:58.083031"
+  },
+  "khuda hafiz": {
+    "answer": "Khuda Hafiz! Allah Hafiz! \ud83d\udc4b",
+    "category": "THANK YOU & GOODBYE",
+    "created": "2026-07-14T07:05:58.098046"
+  },
+  "\ud83d\udc4d": {
+    "answer": "Thank you! I appreciate you! \ud83d\ude0a",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.589547"
+  },
+  "\ud83d\udc4b": {
+    "answer": "Hello to you too! How can I help?",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.605852"
+  },
+  "\ud83d\ude0a": {
+    "answer": "Smiling back at you! What can I do for you?",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.621565"
+  },
+  "\ud83d\ude42": {
+    "answer": "Hello! I'm happy to see you here!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.638325"
+  },
+  "\u2705": {
+    "answer": "Done! Let me know what's next!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.653858"
+  },
+  "\ud83d\ude04": {
+    "answer": "You're smiling! That makes me happy! \ud83d\ude0a",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.669857"
+  },
+  "\ud83d\ude02": {
+    "answer": "You made me laugh! \ud83d\ude02 What's the joke?",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.685844"
+  },
+  "\ud83e\udd23": {
+    "answer": "That's hilarious! \ud83e\udd23 Tell me more!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.701141"
+  },
+  "\u2764\ufe0f": {
+    "answer": "You're sending love! \u2764\ufe0f Right back at you!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.714512"
+  },
+  "\ud83d\udc95": {
+    "answer": "Aww, that's so sweet! \ud83d\udc95 Thank you!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.727042"
+  },
+  "\u2728": {
+    "answer": "You're sparkling! \u2728 You're amazing!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.740973"
+  },
+  "\ud83c\udf89": {
+    "answer": "Party time! \ud83c\udf89 Let's celebrate your visit!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.754146"
+  },
+  "\ud83d\udd25": {
+    "answer": "You're on fire! \ud83d\udd25 Keep the questions coming!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.768045"
+  },
+  "\ud83d\ude4f": {
+    "answer": "Namaste! \ud83d\ude4f Thanks for the blessing!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.782646"
+  },
+  "\ud83d\udcaf": {
+    "answer": "100%! You're awesome! \ud83d\udcaf",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.794900"
+  },
+  "\ud83e\udd14": {
+    "answer": "Thinking! \ud83e\udd14 Take your time, I'll be here.",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.808993"
+  },
+  "\ud83e\udd17": {
+    "answer": "Hugs back to you! \ud83e\udd17 You're wonderful!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.823861"
+  },
+  "\ud83d\ude0e": {
+    "answer": "You're cool! \ud83d\ude0e Keep being awesome!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.837115"
+  },
+  "\ud83d\udc40": {
+    "answer": "I'm watching! \ud83d\udc40 Ready for your question!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.848330"
+  },
+  "\ud83d\udc4f": {
+    "answer": "Clapping for you! \ud83d\udc4f You're doing great!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.862163"
+  },
+  "\ud83d\udcaa": {
+    "answer": "You're strong! \ud83d\udcaa Keep going!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.876590"
+  },
+  "\ud83c\udf1f": {
+    "answer": "You're a star! \ud83c\udf1f Keep shining!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.889952"
+  },
+  "\ud83c\udf08": {
+    "answer": "You're colorful! \ud83c\udf08 Happy vibes only!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.902518"
+  },
+  "\ud83c\udfaf": {
+    "answer": "Right on target! \ud83c\udfaf Great question!",
+    "category": "Emojis",
+    "created": "2026-07-14T07:06:30.917725"
+  },
+  "tell me": {
+    "answer": "Tell me what? I'm all ears! \ud83d\udc42",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.388324"
+  },
+  "tell me something": {
+    "answer": "Something... hmm... Did you know I love learning from you? \ud83d\ude04",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.401364"
+  },
+  "tell me more": {
+    "answer": "More? I'd love to learn more from you!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.414917"
+  },
+  "show me": {
+    "answer": "Show you? I'm text-based, but I can tell you! \ud83d\ude0a",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.430406"
+  },
+  "give me": {
+    "answer": "Give you what? Ask me a question and I'll answer!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.445020"
+  },
+  "help me": {
+    "answer": "I'm here to help! What do you need?",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.459932"
+  },
+  "explain": {
+    "answer": "Explain? Sure! Ask me a specific question!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.474329"
+  },
+  "describe": {
+    "answer": "Describe? Tell me what you want to know about!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.489193"
+  },
+  "list": {
+    "answer": "List? What items do you want me to list?",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.500823"
+  },
+  "define": {
+    "answer": "Define? I can define things! Ask me \"What is X?\"!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.516118"
+  },
+  "mean": {
+    "answer": "\"Mean\" what? If you mean a definition, ask me \"What is X?\"!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.529911"
+  },
+  "start": {
+    "answer": "I'm ready when you are! What's your first question?",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.546568"
+  },
+  "begin": {
+    "answer": "Let's begin! Ask me anything! \ud83d\ude80",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.561900"
+  },
+  "go": {
+    "answer": "Go ahead! I'm listening! \ud83d\udc42",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.579206"
+  },
+  "stop": {
+    "answer": "Stopping! I'll wait for your next question.",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.596001"
+  },
+  "pause": {
+    "answer": "Pausing... I'll be here when you come back! \ud83d\ude0a",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.610602"
+  },
+  "resume": {
+    "answer": "Resuming! What would you like to ask next?",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.629533"
+  },
+  "continue": {
+    "answer": "Continuing! Ask away!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.644194"
+  },
+  "next": {
+    "answer": "Next question? I'm ready! \ud83d\ude80",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.658353"
+  },
+  "again": {
+    "answer": "Again! Let's try another question!",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.669904"
+  },
+  "reset": {
+    "answer": "Reset! Starting fresh! What do you want to know?",
+    "category": "Commands",
+    "created": "2026-07-14T07:06:40.684104"
+  },
+  "i don't know": {
+    "answer": "That's okay! Ask me something else! \ud83d\ude0a",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.655340"
+  },
+  "i don't understand": {
+    "answer": "Let me try again! Can you rephrase your question?",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.684649"
+  },
+  "i don't get it": {
+    "answer": "I'll try harder! Can you explain what you mean?",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.713287"
+  },
+  "not sure": {
+    "answer": "No worries! I'm here to help however I can.",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.731835"
+  },
+  "perhaps": {
+    "answer": "Perhaps! What else would you like to know?",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.781400"
+  },
+  "hmm": {
+    "answer": "Thinking... \ud83e\udd14 Give me a moment!",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.802396"
+  },
+  "hmmm": {
+    "answer": "Hmmm... Let me think about that one! \ud83e\udd14",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.827213"
+  },
+  "ugh": {
+    "answer": "Sorry you're feeling that way! Can I help somehow? \ud83d\ude0a",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.845894"
+  },
+  "meh": {
+    "answer": "Meh! Not feeling it! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.199763"
+  },
+  "whoa": {
+    "answer": "Whoa! That's a cool thing to say! \ud83d\ude04",
+    "category": "Uncertain",
+    "created": "2026-07-14T07:07:01.877133"
+  },
+  "wow": {
+    "answer": "Wow! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.774840"
+  },
+  "lol": {
+    "answer": "Laughing out loud! \ud83d\ude02",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.016142"
+  },
+  "rofl": {
+    "answer": "Rolling on the floor laughing! \ud83e\udd23",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.306549"
+  },
+  "lmao": {
+    "answer": "Laughing my a** off! \ud83d\ude02",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.960147"
+  },
+  "stfu": {
+    "answer": "Shut the f*** up! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.810808"
+  },
+  "idk": {
+    "answer": "I don't know! But I'll try! \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.533135"
+  },
+  "idc": {
+    "answer": "I don't care! But I care about you! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.510384"
+  },
+  "tbh": {
+    "answer": "To be honest! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.003950"
+  },
+  "fr": {
+    "answer": "For real! You're amazing! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.234900"
+  },
+  "ngl": {
+    "answer": "Not gonna lie! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.386789"
+  },
+  "nvm": {
+    "answer": "Never mind! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.558785"
+  },
+  "bc": {
+    "answer": "Because you're amazing! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.265501"
+  },
+  "btw": {
+    "answer": "By the way, you're awesome! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.519117"
+  },
+  "omw": {
+    "answer": "On my way! \ud83d\ude97",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.623841"
+  },
+  "imho": {
+    "answer": "In my humble opinion! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.682912"
+  },
+  "ikr": {
+    "answer": "I know, right! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.601406"
+  },
+  "smh": {
+    "answer": "Shaking my head! \ud83e\udd26",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.600403"
+  },
+  "af": {
+    "answer": "As f***! You're awesome af! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.730959"
+  },
+  "afaik": {
+    "answer": "As far as I know, you're great! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.017589"
+  },
+  "afk": {
+    "answer": "Away from keyboard! Come back soon! \ud83d\udc4b",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.757287"
+  },
+  "ama": {
+    "answer": "Ask me anything! I'm ready! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.054022"
+  },
+  "amof": {
+    "answer": "As a matter of fact, you're awesome!",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.787914"
+  },
+  "asap": {
+    "answer": "As soon as possible! I'm here when you need me!",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.802431"
+  },
+  "bae": {
+    "answer": "You're my BAE! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.199618"
+  },
+  "bff": {
+    "answer": "Best friends forever! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.347750"
+  },
+  "brb": {
+    "answer": "Be right back! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.471389"
+  },
+  "byob": {
+    "answer": "Bring your own bot! I'm here! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.578363"
+  },
+  "cba": {
+    "answer": "Can't be asked? That's okay! Take your time!",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.881699"
+  },
+  "cmiiw": {
+    "answer": "Correct me if I'm wrong! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.677981"
+  },
+  "cmon": {
+    "answer": "Come on! You can do it! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.908585"
+  },
+  "cray": {
+    "answer": "That's cray-cray! \ud83e\udd2a",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.921175"
+  },
+  "crikey": {
+    "answer": "Crikey! That's amazing! \ud83c\udde6\ud83c\uddfa",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.932428"
+  },
+  "dafuq": {
+    "answer": "Dafuq? That's wild! \ud83e\udd2f",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.955946"
+  },
+  "dank": {
+    "answer": "That's dank! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.970138"
+  },
+  "defo": {
+    "answer": "Definitely! You're 100% right! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:23.982756"
+  },
+  "diy": {
+    "answer": "Do it yourself! You've got this! \ud83d\udee0\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.760995"
+  },
+  "dm": {
+    "answer": "Direct message! \ud83d\udcac",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.810608"
+  },
+  "dope": {
+    "answer": "That's dope! \ud83d\udd25 You're killing it!",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.026275"
+  },
+  "dunno": {
+    "answer": "I dunno! But I can try to find out! \ud83e\udd14",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.038667"
+  },
+  "dw": {
+    "answer": "Don't worry! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.832432"
+  },
+  "elite": {
+    "answer": "You're elite! \ud83c\udf1f Top tier!",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.069651"
+  },
+  "ez": {
+    "answer": "Easy! You're a natural! \ud83d\ude0e",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.817488"
+  },
+  "fab": {
+    "answer": "Fabulous! You're amazing! \u2728",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.100268"
+  },
+  "fave": {
+    "answer": "You're my fave! \ud83d\udc95",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.111819"
+  },
+  "fyi": {
+    "answer": "For your information! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.048214"
+  },
+  "gg": {
+    "answer": "Good game! You won! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.777947"
+  },
+  "gj": {
+    "answer": "Good job! You're killing it! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.153214"
+  },
+  "gl": {
+    "answer": "Good luck! \ud83c\udf40",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.163828"
+  },
+  "gonna": {
+    "answer": "Gonna do great things! I believe in you! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.183607"
+  },
+  "gotta": {
+    "answer": "Gotta go? No problem! See you later! \ud83d\udc4b",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.197126"
+  },
+  "gr8": {
+    "answer": "Great! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.211347"
+  },
+  "gtfo": {
+    "answer": "Get the f*** out! Stay! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.256593"
+  },
+  "g2g": {
+    "answer": "Got to go! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.071440"
+  },
+  "hbd": {
+    "answer": "Happy birthday! \ud83c\udf89",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.341747"
+  },
+  "hmu": {
+    "answer": "Hit me up! \ud83d\udcf1",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.365537"
+  },
+  "icymi": {
+    "answer": "In case you missed it! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.488411"
+  },
+  "ig": {
+    "answer": "I guess you're pretty cool! \ud83d\ude0e",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.347798"
+  },
+  "imo": {
+    "answer": "In my opinion! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.705286"
+  },
+  "iykyk": {
+    "answer": "If you know, you know! \ud83d\ude09",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.800041"
+  },
+  "jk": {
+    "answer": "Just kidding! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.836305"
+  },
+  "jsyk": {
+    "answer": "Just so you know! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.868385"
+  },
+  "k": {
+    "answer": "Okay! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.883963"
+  },
+  "kk": {
+    "answer": "Okay okay! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.903141"
+  },
+  "lil": {
+    "answer": "Little but mighty! That's you! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.471123"
+  },
+  "lmk": {
+    "answer": "Let me know! \ud83d\udcf1",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.999388"
+  },
+  "lulz": {
+    "answer": "For the lulz! \ud83d\ude04 That's funny!",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.525039"
+  },
+  "ly": {
+    "answer": "Love you! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.102486"
+  },
+  "lysm": {
+    "answer": "Love you so much! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.156466"
+  },
+  "m8": {
+    "answer": "Mate! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.176041"
+  },
+  "nbd": {
+    "answer": "No big deal! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.315070"
+  },
+  "nfl": {
+    "answer": "Not for long! You'll be a pro soon! \ud83d\ude80",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.592669"
+  },
+  "np": {
+    "answer": "No problem! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.480905"
+  },
+  "omg": {
+    "answer": "Oh my god! \ud83d\ude31",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.608815"
+  },
+  "oof": {
+    "answer": "Oof! That's tough! \ud83d\ude05",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.673833"
+  },
+  "oops": {
+    "answer": "Oops! My bad! Let me try again! \ud83d\ude05",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.688873"
+  },
+  "pfft": {
+    "answer": "Pfft! You're too funny! \ud83d\ude02",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.705042"
+  },
+  "pls": {
+    "answer": "Please! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.925882"
+  },
+  "plz": {
+    "answer": "Please! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.900837"
+  },
+  "pog": {
+    "answer": "Poggers! That's amazing! \ud83c\udf89",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.750835"
+  },
+  "pogchamp": {
+    "answer": "POGCHAMP! You're a legend! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.766677"
+  },
+  "ppl": {
+    "answer": "People like you make the world better! \ud83c\udf0d",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.780270"
+  },
+  "probs": {
+    "answer": "Probably! You're probably right! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.793033"
+  },
+  "r u": {
+    "answer": "Are you asking me something? I'm here! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.809628"
+  },
+  "rly": {
+    "answer": "Really? You're that amazing! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.830581"
+  },
+  "rip": {
+    "answer": "Rest in peace! \ud83d\udd4a\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.252440"
+  },
+  "srsly": {
+    "answer": "Seriously? \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.767148"
+  },
+  "sus": {
+    "answer": "That's sus! Suspicious! \ud83d\udd0d",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.450375"
+  },
+  "tbf": {
+    "answer": "To be fair, you're pretty amazing! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:24.968935"
+  },
+  "tmi": {
+    "answer": "Too much information! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.200476"
+  },
+  "u": {
+    "answer": "You! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.440126"
+  },
+  "ur": {
+    "answer": "You're! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.479072"
+  },
+  "uwu": {
+    "answer": "UwU! That's so cute! \ud83e\udd7a",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:25.073845"
+  },
+  "wb": {
+    "answer": "Welcome back! I missed you! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:25.088537"
+  },
+  "wbu": {
+    "answer": "What about you? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.649327"
+  },
+  "wdy": {
+    "answer": "What do you think? I think you're awesome!",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:25.114785"
+  },
+  "wdym": {
+    "answer": "What do you mean? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.671844"
+  },
+  "wfh": {
+    "answer": "Working from home! \ud83c\udfe0",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.693600"
+  },
+  "woke": {
+    "answer": "You're woke! \ud83e\udde0",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.822090"
+  },
+  "wth": {
+    "answer": "What the heck! \ud83d\ude32",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.936537"
+  },
+  "wtf": {
+    "answer": "What the f***? \ud83d\ude32",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.893717"
+  },
+  "wyd": {
+    "answer": "What you doing? \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.958294"
+  },
+  "yall": {
+    "answer": "Y'all are amazing! All of you! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:25.217178"
+  },
+  "yolo": {
+    "answer": "You only live once! \ud83d\ude80",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.185480"
+  },
+  "yt": {
+    "answer": "YouTube? I love learning new things too! \ud83d\udcfa",
+    "category": "Slang",
+    "created": "2026-07-14T07:13:25.243122"
+  },
+  "bet": {
+    "answer": "Bet! Let's do this! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.260996"
+  },
+  "cap": {
+    "answer": "No cap? For real? \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.901759"
+  },
+  "no cap": {
+    "answer": "No cap! I'm being honest! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.849307"
+  },
+  "cappin": {
+    "answer": "You're cappin'? Tell the truth! \ud83d\ude02",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.031468"
+  },
+  "drip": {
+    "answer": "You got drip! Looking fresh! \ud83d\udc54",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.046382"
+  },
+  "fit": {
+    "answer": "Your fit is fire! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.061611"
+  },
+  "fire": {
+    "answer": "That's fire! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.075414"
+  },
+  "goat": {
+    "answer": "GOAT status! \ud83d\udc10",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.717108"
+  },
+  "lit": {
+    "answer": "That's lit! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.105303"
+  },
+  "extra": {
+    "answer": "You're extra! I love it! \ud83d\ude02",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.123874"
+  },
+  "ghosting": {
+    "answer": "Ghosting? Don't do that! \ud83d\udc7b",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.142142"
+  },
+  "salty": {
+    "answer": "Why so salty? Let's be happy! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.159412"
+  },
+  "shade": {
+    "answer": "Throwing shade? I see you! \ud83d\ude0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.174311"
+  },
+  "slay": {
+    "answer": "You slay! \ud83d\udc85",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.410204"
+  },
+  "tea": {
+    "answer": "Spill the tea! \u2615",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.512606"
+  },
+  "sis": {
+    "answer": "Sis! You're amazing! \ud83d\udc95",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.226592"
+  },
+  "fam": {
+    "answer": "Fam! You're my people! \ud83d\udc4a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.242339"
+  },
+  "yeet": {
+    "answer": "YEET! \ud83d\ude80",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.845759"
+  },
+  "finna": {
+    "answer": "I'm finna do it! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.197124"
+  },
+  "lowkey": {
+    "answer": "Lowkey, you're pretty cool! \ud83d\ude0e",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.777634"
+  },
+  "highkey": {
+    "answer": "Highkey, you're amazing! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.391258"
+  },
+  "vibe": {
+    "answer": "Good vibes! \u2728",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.696502"
+  },
+  "cringe": {
+    "answer": "That's cringe! \ud83d\ude2c",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.001318"
+  },
+  "mood": {
+    "answer": "Big mood! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.409134"
+  },
+  "stan": {
+    "answer": "I stan you! You're my favorite! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.425033"
+  },
+  "simp": {
+    "answer": "Don't be a simp! Be yourself! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.441573"
+  },
+  "wavy": {
+    "answer": "You're wavy! Keep it cool! \ud83c\udf0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.460912"
+  },
+  "gucci": {
+    "answer": "It's all Gucci! Everything's good! \ud83d\ude0e",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.479931"
+  },
+  "juice": {
+    "answer": "You got juice! \ud83d\udd0b",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.492919"
+  },
+  "flex": {
+    "answer": "Flex on 'em! Show what you got! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.507008"
+  },
+  "clout": {
+    "answer": "You got clout! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.520674"
+  },
+  "hype": {
+    "answer": "Hype train! Choo choo! \ud83d\ude82",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.537724"
+  },
+  "ratio": {
+    "answer": "Ratio'd! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.165025"
+  },
+  "fax": {
+    "answer": "No fax? That's facts! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.570593"
+  },
+  "savage": {
+    "answer": "You're a savage! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.277674"
+  },
+  "snatched": {
+    "answer": "You're looking snatched! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.607172"
+  },
+  "period": {
+    "answer": "Period! End of discussion! \ud83d\udd1a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.009462"
+  },
+  "purr": {
+    "answer": "Purr! You ate that up! \ud83d\udc31",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.119939"
+  },
+  "bussin": {
+    "answer": "That's delicious! \ud83d\udc68\u200d\ud83c\udf73\ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.886779"
+  },
+  "chef's kiss": {
+    "answer": "Chef's kiss! \ud83d\udc68\u200d\ud83c\udf73 Perfect!",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.674396"
+  },
+  "dab": {
+    "answer": "Dab on 'em! \ud83d\ude0e",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.689959"
+  },
+  "flip": {
+    "answer": "Flip it! Reverse it! \ud83d\udd04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.702953"
+  },
+  "hundo p": {
+    "answer": "100%! You're right! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.733927"
+  },
+  "mega": {
+    "answer": "Mega cool! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.749685"
+  },
+  "mini": {
+    "answer": "Mini but mighty! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.764196"
+  },
+  "noob": {
+    "answer": "Noob! Don't worry, I'm friendly! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.835009"
+  },
+  "n00b": {
+    "answer": "n00b! Don't worry, I'm friendly! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.794241"
+  },
+  "owned": {
+    "answer": "Pwned! You got this! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.807267"
+  },
+  "pwned": {
+    "answer": "Pwned! You're a legend! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.825138"
+  },
+  "rekt": {
+    "answer": "Rekt! \ud83d\udd25 But in a good way!",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.838040"
+  },
+  "roast": {
+    "answer": "Roasted! \ud83d\udd25 You're hilarious!",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.856039"
+  },
+  "smack": {
+    "answer": "Smack! That's a good point! \ud83c\udfaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:01.874473"
+  },
+  "wp": {
+    "answer": "Well played! You're good! \ud83d\udc4f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.795594"
+  },
+  "nerf": {
+    "answer": "That's too OP! Nerf it! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.849954"
+  },
+  "op": {
+    "answer": "Original poster! You! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.655929"
+  },
+  "buff": {
+    "answer": "Needs a buff! \ud83d\udd27",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.887660"
+  },
+  "farm": {
+    "answer": "Farming! Grinding! \ud83e\uddd1\u200d\ud83c\udf3e",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.903193"
+  },
+  "tilt": {
+    "answer": "Don't tilt! Stay calm! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.918093"
+  },
+  "carry": {
+    "answer": "Carry me! You're the best! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.931363"
+  },
+  "feed": {
+    "answer": "In the feed! \ud83d\udcf1",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.452576"
+  },
+  "gank": {
+    "answer": "Gank! Surprise attack! \ud83d\udde1\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.959861"
+  },
+  "push": {
+    "answer": "Push! Go, go, go! \ud83d\ude80",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.976466"
+  },
+  "retreat": {
+    "answer": "Retreat! Fall back! \ud83c\udfc3",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:27.991344"
+  },
+  "boss": {
+    "answer": "You're the boss! \ud83e\udde0",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.006044"
+  },
+  "mob": {
+    "answer": "Mobs incoming! \ud83d\udc7e",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.020460"
+  },
+  "spawn": {
+    "answer": "Spawn point! Starting again! \ud83d\udd04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.033069"
+  },
+  "respawn": {
+    "answer": "Respawned! Back in action! \u26a1",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.046574"
+  },
+  "loot": {
+    "answer": "Loot! Gather loot! \ud83d\udcb0",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.061670"
+  },
+  "pvp": {
+    "answer": "PVP mode! Player vs player! \u2694\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.077000"
+  },
+  "pve": {
+    "answer": "PVE! Player vs environment! \ud83c\udf0d",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.090408"
+  },
+  "raid": {
+    "answer": "Raid! Join the team! \ud83d\udc65",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.104117"
+  },
+  "clan": {
+    "answer": "You got a clan? Nice! \ud83d\udc65",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.118147"
+  },
+  "guild": {
+    "answer": "Guild member? Respect! \ud83c\udfc5",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.134553"
+  },
+  "quest": {
+    "answer": "Quest accepted! \ud83d\udde1\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.152800"
+  },
+  "level up": {
+    "answer": "Level up! You're gaining skills! \ud83d\udcc8",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.167211"
+  },
+  "xp": {
+    "answer": "XP gained! You're leveling up! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.186102"
+  },
+  "rank": {
+    "answer": "Rank up! You're climbing! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.201801"
+  },
+  "leaderboard": {
+    "answer": "You're on the leaderboard! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.215583"
+  },
+  "achievement": {
+    "answer": "Achievement unlocked! \ud83c\udfc5",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.228801"
+  },
+  "trophy": {
+    "answer": "Trophy earned! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.242323"
+  },
+  "skin": {
+    "answer": "New skin! Looking fresh! \ud83c\udfa8",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.258006"
+  },
+  "battle": {
+    "answer": "Battle mode! Let's go! \u2694\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.273316"
+  },
+  "victory": {
+    "answer": "Victory! You win! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.291345"
+  },
+  "defeat": {
+    "answer": "Defeat! But you'll get 'em next time! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.307590"
+  },
+  "match": {
+    "answer": "Match found! Loading... \ud83c\udfae",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.325159"
+  },
+  "queue": {
+    "answer": "In queue! Waiting... \u23f3",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.339618"
+  },
+  "server": {
+    "answer": "Server is loaded! \ud83c\udf10",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.359526"
+  },
+  "ping": {
+    "answer": "Ping is high! \ud83e\udee0",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.376765"
+  },
+  "lag": {
+    "answer": "Lagging! \ud83d\ude05",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.394143"
+  },
+  "fps": {
+    "answer": "FPS matters! \ud83d\udda5\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.408355"
+  },
+  "mouse": {
+    "answer": "Mouse click! \ud83d\uddb1\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.423816"
+  },
+  "keyboard": {
+    "answer": "Typing fast! \u2328\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.438108"
+  },
+  "controller": {
+    "answer": "Controller mode! \ud83c\udfae",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.451711"
+  },
+  "console": {
+    "answer": "Console gaming! \ud83c\udfae",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.472764"
+  },
+  "pc": {
+    "answer": "PC master race! \ud83d\udda5\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.494330"
+  },
+  "screen": {
+    "answer": "Screen check! \ud83d\udda5\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.528839"
+  },
+  "monitor": {
+    "answer": "Monitor mode! \ud83d\udda5\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.550303"
+  },
+  "headset": {
+    "answer": "Headset on! \ud83c\udfa7",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.566326"
+  },
+  "microphone": {
+    "answer": "Mic check! \ud83c\udfa4",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:28.583738"
+  },
+  "pm": {
+    "answer": "Private message! \ud83d\udcac",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.946994"
+  },
+  "like": {
+    "answer": "I like you! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.007750"
+  },
+  "share": {
+    "answer": "Share with friends! \ud83d\udc65",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.540882"
+  },
+  "post": {
+    "answer": "Post it! \ud83d\udcf1",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.040076"
+  },
+  "story": {
+    "answer": "Story time! \ud83d\udcf8",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.054984"
+  },
+  "reel": {
+    "answer": "Reel it in! \ud83c\udfa5",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.071041"
+  },
+  "scroll": {
+    "answer": "Scrolling! \ud83d\udcf1",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.085919"
+  },
+  "viral": {
+    "answer": "Go viral! \ud83d\ude80",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.102260"
+  },
+  "trend": {
+    "answer": "Trending! You're on fire! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.120647"
+  },
+  "hashtag": {
+    "answer": "#YouAreAwesome",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.134749"
+  },
+  "tag": {
+    "answer": "Tag me! I'm always here! \ud83c\udff7\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.150295"
+  },
+  "mention": {
+    "answer": "Mentioned! I'm here! \ud83d\udd14",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.165168"
+  },
+  "notification": {
+    "answer": "Notification! Ding! \ud83d\udd14",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.178871"
+  },
+  "follow": {
+    "answer": "Follow your dreams! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.192685"
+  },
+  "unfollow": {
+    "answer": "Unfollow? Don't leave! \ud83d\ude22",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.204954"
+  },
+  "block": {
+    "answer": "Blocked? No way! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.218379"
+  },
+  "mute": {
+    "answer": "Muted? I'll be quiet! \ud83e\udd2b",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.234753"
+  },
+  "report": {
+    "answer": "Reported! Just kidding! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.250682"
+  },
+  "spam": {
+    "answer": "Don't spam! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.268772"
+  },
+  "algorithm": {
+    "answer": "Algorithm loves you! \ud83d\udcca",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.300628"
+  },
+  "engagement": {
+    "answer": "Engagement is high! \ud83d\udcc8",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.317110"
+  },
+  "reach": {
+    "answer": "Reach your goals! \ud83c\udfaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.337109"
+  },
+  "impression": {
+    "answer": "Making an impression! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.352432"
+  },
+  "click": {
+    "answer": "Click! \ud83d\uddb1\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.368096"
+  },
+  "link": {
+    "answer": "Link in bio! \ud83d\udd17",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.381743"
+  },
+  "bio": {
+    "answer": "Your bio is cute! \ud83d\udcdd",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.395575"
+  },
+  "profile": {
+    "answer": "Profile on point! \ud83d\udc64",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.409351"
+  },
+  "avatar": {
+    "answer": "Love your avatar! \ud83d\udc64",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.425521"
+  },
+  "wall": {
+    "answer": "Post on my wall! \ud83d\udcdd",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.439328"
+  },
+  "timeline": {
+    "answer": "Timeline view! \ud83d\udd52",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.466887"
+  },
+  "notification squad": {
+    "answer": "You're in the squad! \ud83d\udc65",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.480971"
+  },
+  "edit": {
+    "answer": "Edit it! \u270f\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.495042"
+  },
+  "delete": {
+    "answer": "Delete? Are you sure? \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.509501"
+  },
+  "save": {
+    "answer": "Saved! \ud83d\udcbe",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.523348"
+  },
+  "retweet": {
+    "answer": "RT! Retweet this! \ud83d\udd04",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.556344"
+  },
+  "quote": {
+    "answer": "Quote it! \ud83d\udcdd",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.572849"
+  },
+  "reply": {
+    "answer": "Reply! I'm here! \ud83d\udcac",
+    "category": "Slang",
+    "created": "2026-07-14T07:14:49.587255"
+  },
+  "sybau": {
+    "answer": "Shut your bum ass up! But let's keep it friendly! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.643486"
+  },
+  "gfto": {
+    "answer": "Get the f*** out! Stay though! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.694468"
+  },
+  "frfr": {
+    "answer": "For real for real! I mean it! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.708547"
+  },
+  "nbs": {
+    "answer": "No bullsh*t! I'm being honest! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.725477"
+  },
+  "ion": {
+    "answer": "I don't know... but I can try! \ud83e\udd14",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.741375"
+  },
+  "ion even": {
+    "answer": "I don't even know... but I'll figure it out! \ud83e\udde0",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.755863"
+  },
+  "ts": {
+    "answer": "This sh*t! You're talking about something real! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.769454"
+  },
+  "tss": {
+    "answer": "This sh*t is wild! \ud83e\udd2f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.784778"
+  },
+  "asl": {
+    "answer": "I'm a bot, I don't have an age! \ud83e\udd16",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.107683"
+  },
+  "akm": {
+    "answer": "I'm just a bot, but I try my best! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.816293"
+  },
+  "bd": {
+    "answer": "Big deal! You're important! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.835339"
+  },
+  "bffr": {
+    "answer": "Be f***ing for real! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.393776"
+  },
+  "bomboclaat": {
+    "answer": "That's wild! \ud83d\ude32",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.870349"
+  },
+  "capping": {
+    "answer": "You're lying? No cap! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.917037"
+  },
+  "choppa": {
+    "answer": "That's fire! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.932604"
+  },
+  "cook": {
+    "answer": "You're cooking! \ud83d\udd25 Keep going!",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.949277"
+  },
+  "cooked": {
+    "answer": "You're cooking! \ud83d\udd25 That's fire!",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.964871"
+  },
+  "cop": {
+    "answer": "I'll cop that! I'll take it! \ud83d\uded2",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:49.983336"
+  },
+  "cuh": {
+    "answer": "What's up cuh! \ud83d\udc4a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.020758"
+  },
+  "deadass": {
+    "answer": "Deadass? For real? \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.044529"
+  },
+  "dip": {
+    "answer": "I'm out! \ud83d\udeb6",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.067824"
+  },
+  "dips": {
+    "answer": "Leaving! Bye! \ud83d\udc4b",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.086402"
+  },
+  "duh": {
+    "answer": "Duh! Obviously! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.105809"
+  },
+  "eepy": {
+    "answer": "I'm sleepy! \ud83d\ude34",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.124947"
+  },
+  "era": {
+    "answer": "New era! You're growing! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.141350"
+  },
+  "exclusive": {
+    "answer": "Exclusive! Only for you! \ud83d\udd12",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.160887"
+  },
+  "fanum tax": {
+    "answer": "You gotta pay the fanum tax! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.179701"
+  },
+  "fits": {
+    "answer": "Your fits are fire! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.216300"
+  },
+  "fye": {
+    "answer": "That's fye! Fire! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.251530"
+  },
+  "ghost": {
+    "answer": "Ghosting? Don't do that! \ud83d\udc7b",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.268069"
+  },
+  "glizzy": {
+    "answer": "Glizzy! Hot dog! \ud83c\udf2d",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.288600"
+  },
+  "goated": {
+    "answer": "You're goated! \ud83d\udc10",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.306761"
+  },
+  "gravy": {
+    "answer": "That's easy! \ud83d\ude0e",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.329896"
+  },
+  "gyatt": {
+    "answer": "Gyatt! That's crazy! \ud83d\ude32",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.354626"
+  },
+  "hella": {
+    "answer": "That's hella cool! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.376510"
+  },
+  "hits": {
+    "answer": "That hits different! \ud83c\udfaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.408739"
+  },
+  "hits different": {
+    "answer": "That hits different! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.424239"
+  },
+  "holup": {
+    "answer": "Hold up! Wait a minute! \u23f8\ufe0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.443015"
+  },
+  "ion even know": {
+    "answer": "I don't even know! But I'll try! \ud83e\udd14",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.479844"
+  },
+  "jhit": {
+    "answer": "What's up jhit! \ud83d\udc4a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.514957"
+  },
+  "just for the plot": {
+    "answer": "Just for the plot! \ud83d\udcd6",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.534197"
+  },
+  "kappa": {
+    "answer": "Kappa! \ud83d\ude0f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.550807"
+  },
+  "karen": {
+    "answer": "Karen vibes! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.570777"
+  },
+  "keke": {
+    "answer": "Keke! Let's go! \ud83d\ude80",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.590165"
+  },
+  "kiki": {
+    "answer": "Kiki! Let's have fun! \ud83c\udf89",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.606938"
+  },
+  "kinda": {
+    "answer": "Kinda cool! You're awesome! \ud83d\ude0a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.623534"
+  },
+  "kl": {
+    "answer": "Cool! \ud83d\ude0e You're the best!",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.641388"
+  },
+  "kok": {
+    "answer": "KOK! That's crazy! \ud83e\udd2f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.661043"
+  },
+  "laters": {
+    "answer": "Laters! See you later! \ud83d\udc4b",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.678838"
+  },
+  "l + ratio": {
+    "answer": "L + Ratio! You lost! But you'll win next time! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.700319"
+  },
+  "left no crumbs": {
+    "answer": "You left no crumbs! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.719076"
+  },
+  "litty": {
+    "answer": "That's litty! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.738796"
+  },
+  "lock in": {
+    "answer": "Lock in! Focus! \ud83c\udfaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.759707"
+  },
+  "moots": {
+    "answer": "Mutuals! Let's connect! \ud83e\udd1d",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.793285"
+  },
+  "mudded": {
+    "answer": "Mudded! You did that! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.813825"
+  },
+  "nah fr": {
+    "answer": "Nah for real? For real! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.830728"
+  },
+  "odd": {
+    "answer": "That's odd! \ud83e\udd14",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.870304"
+  },
+  "ohio": {
+    "answer": "That's so Ohio! \ud83d\ude02",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.890388"
+  },
+  "okurr": {
+    "answer": "Okurr! Let's go! \ud83c\udf89",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.910624"
+  },
+  "on god": {
+    "answer": "On God! I swear! \ud83d\ude4f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.930811"
+  },
+  "ong": {
+    "answer": "On God! I'm serious! \ud83d\ude4f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.950553"
+  },
+  "oopsie": {
+    "answer": "Oopsie! My bad! \ud83d\ude05",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.968999"
+  },
+  "outta pocket": {
+    "answer": "That's outta pocket! \ud83d\ude04",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:50.987658"
+  },
+  "periodt": {
+    "answer": "Periodt! End of discussion! \ud83d\udd1a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.030617"
+  },
+  "pluh": {
+    "answer": "Pluh! That's wild! \ud83d\ude32",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.054664"
+  },
+  "pop off": {
+    "answer": "Pop off! You're on fire! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.074530"
+  },
+  "pookie": {
+    "answer": "Pookie! That's cute! \ud83e\udd7a",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.097949"
+  },
+  "queen": {
+    "answer": "You're a queen! \ud83d\udc51",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.145386"
+  },
+  "read": {
+    "answer": "Read! \ud83d\udcd6",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.193841"
+  },
+  "ripped": {
+    "answer": "You're ripped! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.226282"
+  },
+  "rizz": {
+    "answer": "You got rizz! \ud83d\udde3\ufe0f\ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.252377"
+  },
+  "say less": {
+    "answer": "Say less! I got you! \ud83d\udcaa",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.300736"
+  },
+  "sheesh": {
+    "answer": "Sheesh! That's crazy! \ud83d\ude32",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.323730"
+  },
+  "skibidi": {
+    "answer": "Skibidi! That's wild! \ud83e\udd2f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.343355"
+  },
+  "skibidi toilet": {
+    "answer": "Skibidi Toilet! That's funny! \ud83d\ude02",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.362952"
+  },
+  "slaps": {
+    "answer": "That slaps! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.385470"
+  },
+  "slayed": {
+    "answer": "Slayed! \ud83d\udd25 You ate!",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.428567"
+  },
+  "sus af": {
+    "answer": "Sus af! That's suspicious! \ud83d\udd0d",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.473067"
+  },
+  "swag": {
+    "answer": "You got swag! \ud83d\ude0e",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.491752"
+  },
+  "the ick": {
+    "answer": "The ick! That's giving me the ick! \ud83d\ude2c",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.531234"
+  },
+  "the whole 9": {
+    "answer": "The whole 9! Everything! \ud83d\udcaf",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.551612"
+  },
+  "they ate": {
+    "answer": "They ate that up! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.575587"
+  },
+  "this is so real": {
+    "answer": "This is so real! \ud83c\udf1f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.595547"
+  },
+  "this ain't it": {
+    "answer": "This ain't it! \ud83d\ude2c",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.614984"
+  },
+  "touch grass": {
+    "answer": "Touch grass! Go outside! \ud83c\udf3f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.632986"
+  },
+  "unhinged": {
+    "answer": "That's unhinged! \ud83e\udd2f",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.654355"
+  },
+  "valid": {
+    "answer": "That's valid! \u2705",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.673621"
+  },
+  "vibing": {
+    "answer": "Vibing! Good energy! \u2728",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.716240"
+  },
+  "w": {
+    "answer": "W! Win! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.733794"
+  },
+  "w in chat": {
+    "answer": "W in chat! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.756941"
+  },
+  "we up": {
+    "answer": "We up! We're winning! \ud83c\udfc6",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.775852"
+  },
+  "what he say": {
+    "answer": "What he say! Tell me! \ud83d\udc40",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.796903"
+  },
+  "you ate": {
+    "answer": "You ate that up! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.865282"
+  },
+  "you ate that": {
+    "answer": "You ate that! \ud83d\udd25",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.889209"
+  },
+  "you should": {
+    "answer": "You should! Go for it! \ud83d\ude80",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.911178"
+  },
+  "you're giving": {
+    "answer": "You're giving... I'm listening! \ud83d\udc40",
+    "category": "Slang",
+    "created": "2026-07-14T07:16:51.931010"
+  },
+  "101": {
+    "answer": "101! Basics! \ud83d\udcda",
+    "category": "General",
+    "created": "2026-07-14T07:17:14.890207"
+  },
+  "24/7": {
+    "answer": "24/7! Always here! \ud83d\udd52",
+    "category": "General",
+    "created": "2026-07-14T07:17:14.910902"
+  },
+  "4k": {
+    "answer": "4K! Ultra HD quality! \ud83d\udcfa",
+    "category": "General",
+    "created": "2026-07-14T07:17:14.927327"
+  },
+  "411": {
+    "answer": "411! The info! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:14.944195"
+  },
+  "aamof": {
+    "answer": "As a matter of fact, you're awesome! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:14.962073"
+  },
+  "adh": {
+    "answer": "I'll get back to you! \ud83d\udd04",
+    "category": "General",
+    "created": "2026-07-14T07:17:14.978761"
+  },
+  "afair": {
+    "answer": "As far as I remember, you're amazing! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.000202"
+  },
+  "alol": {
+    "answer": "Actually laughing out loud! \ud83d\ude02",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.034561"
+  },
+  "amap": {
+    "answer": "As much as possible! \ud83d\udcaa",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.073066"
+  },
+  "anf": {
+    "answer": "That's so true! \ud83c\udfaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.091009"
+  },
+  "atm": {
+    "answer": "At the moment, I'm here for you! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.126581"
+  },
+  "ayt": {
+    "answer": "Are you there? Yes, I'm always here! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.143095"
+  },
+  "b4": {
+    "answer": "Before! Think before you act! \ud83e\udde0",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.161660"
+  },
+  "b4n": {
+    "answer": "Bye for now! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.182044"
+  },
+  "bbl": {
+    "answer": "Be back later! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.219834"
+  },
+  "bbs": {
+    "answer": "Be back soon! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.242293"
+  },
+  "bcnu": {
+    "answer": "Be seeing you! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.299889"
+  },
+  "bday": {
+    "answer": "Happy birthday! \ud83c\udf89",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.324603"
+  },
+  "bffl": {
+    "answer": "Best friends for life! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.370635"
+  },
+  "bfn": {
+    "answer": "Bye for now! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.416176"
+  },
+  "bol": {
+    "answer": "Best of luck! \ud83c\udf40",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.440345"
+  },
+  "bts": {
+    "answer": "Behind the scenes! \ud83c\udfac",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.496001"
+  },
+  "bwl": {
+    "answer": "Bursting with laughter! \ud83d\ude02",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.552358"
+  },
+  "byoc": {
+    "answer": "Bring your own creativity! \ud83c\udfa8",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.598803"
+  },
+  "cak": {
+    "answer": "You're a cake! Sweet and awesome! \ud83c\udf82",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.619279"
+  },
+  "cd9": {
+    "answer": "Come here! \ud83d\udce2",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.637612"
+  },
+  "cmb": {
+    "answer": "Call me back! \ud83d\udcde",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.660387"
+  },
+  "cul8r": {
+    "answer": "See you later! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.695161"
+  },
+  "d/c": {
+    "answer": "Disconnected? Let's reconnect! \ud83d\udd04",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.739448"
+  },
+  "dl": {
+    "answer": "Download! \ud83d\udce5",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.783465"
+  },
+  "eod": {
+    "answer": "End of discussion! \ud83d\udd1a",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.856316"
+  },
+  "eta": {
+    "answer": "Estimated time of arrival! \ud83d\udd52",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.874700"
+  },
+  "ezk": {
+    "answer": "Easy! \ud83d\ude0e",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.891908"
+  },
+  "f2f": {
+    "answer": "Face to face! \ud83d\udc65",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.909003"
+  },
+  "faq": {
+    "answer": "Frequently asked questions! \ud83d\udcda",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.927501"
+  },
+  "fb": {
+    "answer": "Facebook! \ud83d\udcf1",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.944208"
+  },
+  "fomo": {
+    "answer": "Fear of missing out! \ud83d\ude05",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.963896"
+  },
+  "ftf": {
+    "answer": "Face to face! \ud83d\udc65",
+    "category": "General",
+    "created": "2026-07-14T07:17:15.984399"
+  },
+  "ftw": {
+    "answer": "For the win! \ud83c\udfc6",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.006766"
+  },
+  "fwiw": {
+    "answer": "For what it's worth! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.029602"
+  },
+  "g2r": {
+    "answer": "Got to run! \ud83c\udfc3",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.091794"
+  },
+  "gal": {
+    "answer": "Get a life! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.107511"
+  },
+  "gbh": {
+    "answer": "Great big hug! \ud83e\udd17",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.123982"
+  },
+  "gf": {
+    "answer": "Girlfriend! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.145583"
+  },
+  "gnsd": {
+    "answer": "Good night, sleep well! \ud83c\udf19",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.187766"
+  },
+  "hagd": {
+    "answer": "Have a great day! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.276695"
+  },
+  "hak": {
+    "answer": "Hugs and kisses! \ud83e\udd17",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.297282"
+  },
+  "hb": {
+    "answer": "Happy birthday! \ud83c\udf82",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.320118"
+  },
+  "hoas": {
+    "answer": "Hold on a second! \u23f8\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.395258"
+  },
+  "hth": {
+    "answer": "Hope that helps! \ud83d\ude4f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.418039"
+  },
+  "iac": {
+    "answer": "In any case! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.443785"
+  },
+  "ic": {
+    "answer": "I see! \ud83d\udc40",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.465803"
+  },
+  "idr": {
+    "answer": "I don't remember! \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.557007"
+  },
+  "iirc": {
+    "answer": "If I recall correctly! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.578761"
+  },
+  "ily": {
+    "answer": "I love you! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.623405"
+  },
+  "ilysm": {
+    "answer": "I love you so much! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.643414"
+  },
+  "im": {
+    "answer": "Instant message! \ud83d\udcac",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.665049"
+  },
+  "ims": {
+    "answer": "I'm sorry! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.722458"
+  },
+  "irl": {
+    "answer": "In real life! \ud83c\udf0d",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.742899"
+  },
+  "isly": {
+    "answer": "I seriously love you! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.764409"
+  },
+  "itfy": {
+    "answer": "I totally feel you! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.781114"
+  },
+  "jic": {
+    "answer": "Just in case! \ud83d\udee1\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.817650"
+  },
+  "jly": {
+    "answer": "Just love you! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.852205"
+  },
+  "kms": {
+    "answer": "KMS! Just kidding! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.920725"
+  },
+  "l8r": {
+    "answer": "Later! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.939798"
+  },
+  "lmfao": {
+    "answer": "Laughing my f***ing a** off! \ud83d\ude02",
+    "category": "General",
+    "created": "2026-07-14T07:17:16.980355"
+  },
+  "loml": {
+    "answer": "Love of my life! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.034506"
+  },
+  "lsd": {
+    "answer": "Let's do this! \ud83d\ude80",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.052198"
+  },
+  "lsk": {
+    "answer": "Let's keep going! \ud83d\ude80",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.068419"
+  },
+  "ltl": {
+    "answer": "Let's talk later! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.084675"
+  },
+  "lylas": {
+    "answer": "Love you like a sister! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.121714"
+  },
+  "lylc": {
+    "answer": "Love you like crazy! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.138392"
+  },
+  "mia": {
+    "answer": "Missing in action! \ud83d\udd75\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.214901"
+  },
+  "mirl": {
+    "answer": "Meet in real life! \ud83c\udf0d",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.232268"
+  },
+  "msg": {
+    "answer": "Message! \ud83d\udcac",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.251127"
+  },
+  "myob": {
+    "answer": "Mind your own business! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.270331"
+  },
+  "n1": {
+    "answer": "Nice one! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.285162"
+  },
+  "nagi": {
+    "answer": "Not a good idea! \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.300017"
+  },
+  "ne1": {
+    "answer": "Anyone? \ud83d\udc40",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.330103"
+  },
+  "nfs": {
+    "answer": "Not for sale! \ud83d\uded1",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.346785"
+  },
+  "nfw": {
+    "answer": "No f***ing way! \ud83d\ude32",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.365429"
+  },
+  "nh": {
+    "answer": "Nice house! \ud83c\udfe0",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.406560"
+  },
+  "nm": {
+    "answer": "Not much! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.444941"
+  },
+  "nmp": {
+    "answer": "Not my problem! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.461253"
+  },
+  "nrn": {
+    "answer": "No reply needed! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.499526"
+  },
+  "nsfw": {
+    "answer": "Not safe for work! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.517995"
+  },
+  "nt": {
+    "answer": "Nice try! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.538780"
+  },
+  "nyc": {
+    "answer": "New York City! \ud83d\uddfd",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.576925"
+  },
+  "oic": {
+    "answer": "Oh, I see! \ud83d\udc40",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.592980"
+  },
+  "ootd": {
+    "answer": "Outfit of the day! \ud83d\udc54",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.639281"
+  },
+  "otoh": {
+    "answer": "On the other hand! \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.675982"
+  },
+  "otp": {
+    "answer": "One true pairing! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.696140"
+  },
+  "p2p": {
+    "answer": "Peer to peer! \ud83e\udd1d",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.713102"
+  },
+  "pb": {
+    "answer": "Personal best! \ud83c\udfc6",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.731462"
+  },
+  "pbs": {
+    "answer": "Please be serious! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.755754"
+  },
+  "pcm": {
+    "answer": "Please call me! \ud83d\udcde",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.776770"
+  },
+  "pda": {
+    "answer": "Public display of affection! \u2764\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.799781"
+  },
+  "pebcak": {
+    "answer": "Problem exists between chair and keyboard! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.823934"
+  },
+  "pfb": {
+    "answer": "Please find below! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.844661"
+  },
+  "pita": {
+    "answer": "Pain in the a**! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.867814"
+  },
+  "plmk": {
+    "answer": "Please let me know! \ud83d\udcf1",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.883848"
+  },
+  "pos": {
+    "answer": "Parent over shoulder! \ud83d\udc40",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.970266"
+  },
+  "pov": {
+    "answer": "Point of view! \ud83c\udfac",
+    "category": "General",
+    "created": "2026-07-14T07:17:17.997904"
+  },
+  "pp": {
+    "answer": "PayPal! \ud83d\udcb0",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.019203"
+  },
+  "prw": {
+    "answer": "Parents are watching! \ud83d\udc40",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.039143"
+  },
+  "ps": {
+    "answer": "Post script! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.063041"
+  },
+  "ptl": {
+    "answer": "Praise the Lord! \ud83d\ude4f",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.085841"
+  },
+  "pto": {
+    "answer": "Paid time off! \ud83c\udfd6\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.111478"
+  },
+  "pwn": {
+    "answer": "Pwned! You got this! \ud83d\udcaa",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.136361"
+  },
+  "q4u": {
+    "answer": "Question for you! \u2753",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.164652"
+  },
+  "qotd": {
+    "answer": "Quote of the day! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.191114"
+  },
+  "qt": {
+    "answer": "Cutie! \ud83e\udd70",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.212678"
+  },
+  "r&r": {
+    "answer": "Rest and relaxation! \ud83d\udecb\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.233343"
+  },
+  "rl": {
+    "answer": "Real life! \ud83c\udf0d",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.278296"
+  },
+  "roflmao": {
+    "answer": "Rolling on the floor laughing my a** off! \ud83e\udd23",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.325343"
+  },
+  "rt": {
+    "answer": "Retweet! \ud83d\udd04",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.345837"
+  },
+  "rts": {
+    "answer": "Read the screen! \ud83d\udcf1",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.367327"
+  },
+  "s2r": {
+    "answer": "Send to receive! \ud83d\udce9",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.391401"
+  },
+  "sap": {
+    "answer": "Seriously awesome person! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.460910"
+  },
+  "sb": {
+    "answer": "Somebody! \ud83d\udc40",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.484182"
+  },
+  "sfw": {
+    "answer": "Safe for work! \ud83d\udcbc",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.510480"
+  },
+  "sig": {
+    "answer": "Special interest group! \ud83d\udc65",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.532553"
+  },
+  "sit": {
+    "answer": "Stay in touch! \ud83d\udcf1",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.552918"
+  },
+  "skl": {
+    "answer": "School! \ud83c\udfeb",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.579079"
+  },
+  "sms": {
+    "answer": "Text message! \ud83d\udcac",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.620464"
+  },
+  "so": {
+    "answer": "Significant other! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.639662"
+  },
+  "sol": {
+    "answer": "Sooner or later! \u23f0",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.660719"
+  },
+  "sos": {
+    "answer": "Help! \ud83c\udd98",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.685594"
+  },
+  "spk": {
+    "answer": "Speak! \ud83d\udde3\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.719645"
+  },
+  "sq": {
+    "answer": "Square! \ud83d\udcd0",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.744382"
+  },
+  "ssdd": {
+    "answer": "Same stuff, different day! \ud83d\udd04",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.789794"
+  },
+  "stg": {
+    "answer": "Swear to God! \ud83d\ude4f",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.831877"
+  },
+  "str8": {
+    "answer": "Straight! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.850155"
+  },
+  "swak": {
+    "answer": "Sealed with a kiss! \ud83d\udc8b",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.890855"
+  },
+  "swdyt": {
+    "answer": "So what do you think? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.908025"
+  },
+  "syl": {
+    "answer": "See you later! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.925570"
+  },
+  "syt": {
+    "answer": "See you tomorrow! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.943688"
+  },
+  "t2ul": {
+    "answer": "Talk to you later! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.964022"
+  },
+  "tafn": {
+    "answer": "That's all for now! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:18.985782"
+  },
+  "tc": {
+    "answer": "Take care! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.023123"
+  },
+  "tdlr": {
+    "answer": "Too long, didn't read! \ud83d\udcdd",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.043394"
+  },
+  "tfs": {
+    "answer": "Thanks for sharing! \ud83d\ude4f",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.063769"
+  },
+  "tgif": {
+    "answer": "Thank God it's Friday! \ud83c\udf89",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.084497"
+  },
+  "tia": {
+    "answer": "Thanks in advance! \ud83d\ude4f",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.139124"
+  },
+  "til": {
+    "answer": "Today I learned! \ud83d\udcda",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.162353"
+  },
+  "tlc": {
+    "answer": "Tender loving care! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.180656"
+  },
+  "tmrw": {
+    "answer": "Tomorrow! \ud83d\udcc5",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.220363"
+  },
+  "tnt": {
+    "answer": "Till next time! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.240317"
+  },
+  "tp": {
+    "answer": "Toilet paper! \ud83e\uddfb",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.259830"
+  },
+  "tr": {
+    "answer": "Trust! \ud83d\udcaf",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.279562"
+  },
+  "ttfn": {
+    "answer": "Ta-ta for now! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.297763"
+  },
+  "tty": {
+    "answer": "Talk to you! \ud83d\udc4b",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.317654"
+  },
+  "tu": {
+    "answer": "Thank you! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.357397"
+  },
+  "txt": {
+    "answer": "Text! \ud83d\udcac",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.376101"
+  },
+  "u2": {
+    "answer": "You too! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.459215"
+  },
+  "urw": {
+    "answer": "You're welcome! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.500070"
+  },
+  "uv": {
+    "answer": "Unpleasant! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.520295"
+  },
+  "v": {
+    "answer": "Very! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.548589"
+  },
+  "vip": {
+    "answer": "Very important person! \ud83d\udc51",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.568856"
+  },
+  "w/": {
+    "answer": "With! \ud83e\udd1d",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.587418"
+  },
+  "w/o": {
+    "answer": "Without! \ud83e\udd1d",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.606489"
+  },
+  "w8": {
+    "answer": "Wait! \u23f8\ufe0f",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.629856"
+  },
+  "wit": {
+    "answer": "What is that? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.715399"
+  },
+  "wk": {
+    "answer": "Week! \ud83d\udcc5",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.734069"
+  },
+  "wkd": {
+    "answer": "Weekend! \ud83c\udf89",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.753873"
+  },
+  "wr": {
+    "answer": "Wrong! \u274c",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.793450"
+  },
+  "wru": {
+    "answer": "Where are you? \ud83d\udccd",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.812709"
+  },
+  "wts": {
+    "answer": "What's that? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.855287"
+  },
+  "wtb": {
+    "answer": "Want to buy! \ud83d\uded2",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.875028"
+  },
+  "wtg": {
+    "answer": "Way to go! \ud83c\udfc6",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.913385"
+  },
+  "wyg": {
+    "answer": "What you got? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:19.982785"
+  },
+  "wym": {
+    "answer": "What you mean? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.005439"
+  },
+  "wys": {
+    "answer": "What you saying? \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.028966"
+  },
+  "wywh": {
+    "answer": "Wish you were here! \ud83d\udc95",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.051128"
+  },
+  "x": {
+    "answer": "Kiss! \ud83d\udc8b",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.072446"
+  },
+  "xd": {
+    "answer": "Laughing face! \ud83d\ude02",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.095953"
+  },
+  "xoxo": {
+    "answer": "Hugs and kisses! \ud83e\udd17\ud83d\udc8b",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.118508"
+  },
+  "y": {
+    "answer": "Why! \ud83e\udd14",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.141160"
+  },
+  "y2k": {
+    "answer": "Year 2000! \ud83c\udf89",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.163882"
+  },
+  "yr": {
+    "answer": "Your! \ud83c\udf1f",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.205474"
+  },
+  "yw": {
+    "answer": "You're welcome! \ud83d\ude0a",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.224598"
+  },
+  "yyssw": {
+    "answer": "Yeah, yeah, sure, whatever! \ud83d\ude04",
+    "category": "General",
+    "created": "2026-07-14T07:17:20.245010"
+  }
+}
